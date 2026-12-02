@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font: 16px/1.5 Arial, sans-serif;
+}
+
+main {
+    max-width: 640px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.box-area {
+    /* The parent is already positioned for step 4. */
+    position: relative;
+    border: 2px solid #673c93;
+    min-height: 96px;
+}
+
+.move-box {
+    /* Change this position in steps 3 and 4. */
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 160px;
+    background: #673c93;
+    color: white;
+    text-align: center;
+}
+
+.watch-row {
+    margin: 0;
+    background: #e8edf2;
+}
+
+#last-line {
+    margin: 0;
+}
+
+.site-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 8px;
+    background: #206846;
+    color: white;
+    text-align: center;
+}

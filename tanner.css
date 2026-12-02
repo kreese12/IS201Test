@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    background-color: #f2f5f8;
+    color: #18263b;
+    font-family: Arial, sans-serif;
+}
+
+.page-header {
+    padding: 16px;
+    background-color: #002e5d;
+    color: white;
+}
+
+h1 {
+    margin: 0;
+}
+
+.gallery {
+    position: relative;
+    width: 90%;
+    margin-top: 16px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 48px;
+}
+
+.photo-card {
+    margin-bottom: 16px;
+    padding: 16px;
+    background-color: white;
+}
+
+.photo-wrap {
+    width: 55%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.aerial-photo {
+    display: block;
+    width: 100%;
+}
+
+.badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 4px;
+    background-color: #673c93;
+    color: white;
+}
+
+.atrium-photo {
+    width: 45%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.site-footer {
+    padding: 8px;
+    background-color: #206846;
+    color: white;
+    text-align: center;
+}
